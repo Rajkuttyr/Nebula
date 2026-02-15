@@ -1,0 +1,67 @@
+body{
+    margin:0;
+    font-family:Arial;
+    background:#0a0f1c;
+    color:white;
+}
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 50px;
+    background:#050814;
+}
+
+.logo-container{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.logo{
+    width:50px;
+    animation:spin 8s linear infinite;
+}
+
+@keyframes spin{
+    100%{
+        transform:rotate(360deg);
+    }
+}
+
+nav a{
+    color:white;
+    margin-left:20px;
+    text-decoration:none;
+}
+
+nav a:hover{
+    color:#00f7ff;
+}
+
+.hero{
+    text-align:center;
+    padding:100px 20px;
+}
+
+.hero button{
+    padding:12px 25px;
+    background:#0066ff;
+    border:none;
+    color:white;
+    cursor:pointer;
+}
+
+.cards{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+}
+
+.card{
+    background:#111a30;
+    padding:20px;
+    width:220px;
+    border-radius:10px;
+}
